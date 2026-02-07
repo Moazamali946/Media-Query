@@ -1,0 +1,39 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.box{
+    background-color: aqua;
+    height: 100vh;
+}
+/* Media Query For large Devices */
+@media (max-width: 1990px) {
+    .box{
+        background-color: red;
+    }
+}
+/* Media Query For Dekstop Devices*/
+@media (max-width: 1080px) {
+    .box{
+        background-color: brown;
+    }
+}
+/* Media Query For Medium Devices*/
+@media (max-width: 720px) {
+    .box{
+        background-color: Pink;
+    }
+}
+/* Media Query For Small devices*/
+@media (max-width: 680px) {
+    .box{
+        background-color: Black;
+    }
+}
+/* Media Query For 1080px dekstop sise */
+@media (max-width: 420px) {
+    .box{
+        background-color: blue;
+    }
+}
